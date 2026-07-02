@@ -1,0 +1,6 @@
+*.m text eol=lf
+*.md text eol=lf
+*.gcode text eol=lf
+*.lua text eol=lf
+*.txt text eol=lf
+*.py text eol=lf
